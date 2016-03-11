@@ -1,1 +1,1 @@
-Welcome to the modelgen wiki!
+# сгенерировать скрипт по заданной логике 
